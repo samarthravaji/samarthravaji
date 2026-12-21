@@ -1,14 +1,14 @@
 # ⚡ Hi 👋, I'm Samarth ravaji (SAM)
 **A passionate AIML || maths || full stack from India**
 
-Email Me 👉 ✉️ **abc33@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+Email Me 👉 ✉️ **** For Collaboration/Project or Anything Else. 😊😊
 
 - 🔭 **I’m currently working on:*project*
 - 🌱 **I’m currently learning:*working on skills*
 - 👯 **I’m looking to collaborate on:*collaborate with people who are extraodinary* 
 - 🤔 **I’m looking for help with:** Your project here
-- 💬 **Ask me about:*anything except tech,software 😅* Collaboration, Tech Support
-- 📫 **How to reach me:** 
+- 💬 **Ask me about:*Anything except tech,software 😅* 
+- 📫 **How to reach me:*clg aajao* 
 - 😄 **Pronouns:*samarth ravaji* 
 - ⚡ **Fun fact:*hello pune * 
 
