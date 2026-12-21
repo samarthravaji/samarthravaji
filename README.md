@@ -3,14 +3,14 @@
 
 Email Me 👉 ✉️ **** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 **I’m currently working on:*project*
-- 🌱 **I’m currently learning:*working on skills*
-- 👯 **I’m looking to collaborate on:*collaborate with people who are extraodinary* 
-- 🤔 **I’m looking for help with:** Your project here
-- 💬 **Ask me about:*Anything except tech,software 😅* 
-- 📫 **How to reach me:*clg aajao* 
-- 😄 **Pronouns:*samarth ravaji* 
-- ⚡ **Fun fact:*hello pune * 
+- 🔭 **I’m currently working on:* project*
+- 🌱 **I’m currently learning:* working on skills*
+- 👯 **I’m looking to collaborate on:* collaborate with people who are extraodinary* 
+
+- 💬 **Ask me about:* Anything except tech,software 😅*
+- 📫 **How to reach me:-*Come to college. I wasn't there.* 
+- 😄 **Pronouns:* samarth ravaji* 
+- ⚡ **Fun fact:* hello pune * 
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=alamimran613&theme=radical&no-frame=false&no-bg=false&margin-w=4)
