@@ -1,7 +1,7 @@
-# ⚡ Hi 👋, I'm Samarth ravahi (sam)
+# ⚡ Hi 👋, I'm Samarth ravaji (SAM)
 **A passionate AIML || maths || full stack from India**
 
-Email Me 👉 ✉️ **samarthravaji33@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+Email Me 👉 ✉️ **abc33@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
 - 🔭 **I’m currently working on:*project*
 - 🌱 **I’m currently learning:*working on skills*
