@@ -1,3 +1,37 @@
+
+<div align="center">
+
+# Hey, I'm Samarth Ravaji 👋
+
+### IT Engineering Student | Developer | Tech Explorer
+
+Building things, learning new technologies, and solving problems.
+
+---
+
+💻 **CODE** &nbsp; | &nbsp; 📚 **LEARN** &nbsp; | &nbsp; 🚀 **BUILD**
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
+
+[![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=58A6FF&style=for-the-badge)](https://github.com/)
+
+</div>
+
+---
+
+### About Me
+
+- 🎓 Information Technology Engineering Student
+- 💡 Interested in Software Development and Computer Science
+- 🧠 Learning DSA and exploring AI
+- 🎯 Preparing for GATE CSE
+- 🌱 Always learning something new
+
+
+
+
+
+
 # ⚡ Hi 👋, I'm Samarth ravaji (SAM)
 **A passionate AIML || maths || full stack from India**
 
