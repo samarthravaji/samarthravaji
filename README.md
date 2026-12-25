@@ -21,11 +21,9 @@ Building things, learning new technologies, and solving problems.
 
 ### About Me
 
-- 🎓 Information Technology Engineering Student
-- 💡 Interested in Software Development and Computer Science
-- 🧠 Learning DSA and exploring AI
-- 🎯 Preparing for GATE CSE
-- 🌱 Always learning something new
+- Information Technology Engineering Student
+-  Interested in Software Development and Computer Science
+-  exploring new things like web applications,research papers,quantum computing, new domains
 
 
 
